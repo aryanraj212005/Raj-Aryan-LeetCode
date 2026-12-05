@@ -53,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [2235-add-two-integers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2235-add-two-integers) |
+| [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -246,6 +247,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
+| [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
 ## Least Common Multiple
 |  |
 | ------- |
