@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0015-3sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0015-3sum) |
+| [0148-sort-list](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0148-sort-list) |
 | [0268-missing-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0268-missing-number) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0005-longest-palindromic-substring](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0015-3sum) |
+| [0148-sort-list](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0148-sort-list) |
 | [0680-valid-palindrome-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0845-longest-mountain-in-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0845-longest-mountain-in-array) |
 | [0942-di-string-match](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0942-di-string-match) |
@@ -151,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0004-median-of-two-sorted-arrays](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0004-median-of-two-sorted-arrays) |
+| [0148-sort-list](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0148-sort-list) |
 ## Geometry
 |  |
 | ------- |
@@ -273,5 +276,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0148-sort-list](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0148-sort-list) |
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
