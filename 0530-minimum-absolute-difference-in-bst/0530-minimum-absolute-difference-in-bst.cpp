@@ -11,17 +11,20 @@
  */
 class Solution {
 public:
-    vector<int>ans;
-    int getMinimumDifference(TreeNode* root) {
-        if(root == NULL) return 0;
-        
-        getMinimumDifference(root->left);
-        ans.push_back(root->val);
-        getMinimumDifference(root->right);
-        int mini = INT_MAX;
-        for(int i=1;i<ans.size();i++) {
-            mini = min(abs(ans[i] - ans[i-1]) , mini); 
+    int mini = INT_MAX;
+    TreeNode* prev = NULL;
+    void inorder(TreeNode* root) {
+        if(root == NULL ) return;
+        inorder(root->left);
+        if(prev != NULL) {
+            mini = min(mini , root->val - prev->val);
         }
+        prev = root;
+        inorder(root->right);
+    }
+
+    int getMinimumDifference(TreeNode* root) {
+        inorder(root);
         return mini;
     }
 };
