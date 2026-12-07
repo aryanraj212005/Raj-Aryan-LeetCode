@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1025-divisor-game) |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1518-water-bottles](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1518-water-bottles) |
 | [2235-add-two-integers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2235-add-two-integers) |
@@ -269,4 +270,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
+## Linked List
+|  |
+| ------- |
+| [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 <!---LeetCode Topics End-->
