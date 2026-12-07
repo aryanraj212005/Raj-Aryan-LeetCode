@@ -17,10 +17,9 @@ public:
             ans.push_back(temp->val);
             temp = temp->next;
         }
-        int n = ans.size();
         int a = 1;
         long long value = 0;
-        for(int i=n-1;i>=0;i--) {
+        for(int i=ans.size()-1;i>=0;i--) {
             value += ans[i] * a;
             a *= 2;
         }
