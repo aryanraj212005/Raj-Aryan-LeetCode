@@ -205,11 +205,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0112-path-sum) |
 | [0572-subtree-of-another-tree](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0572-subtree-of-another-tree) |
 ## Depth-First Search
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0200-number-of-islands) |
 | [0572-subtree-of-another-tree](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0572-subtree-of-another-tree) |
 ## String Matching
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [0112-path-sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0112-path-sum) |
 | [0572-subtree-of-another-tree](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0572-subtree-of-another-tree) |
 ## Hash Function
 |  |
@@ -237,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0112-path-sum](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0112-path-sum) |
 | [0200-number-of-islands](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0200-number-of-islands) |
 | [0994-rotting-oranges](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0994-rotting-oranges) |
 ## Union-Find
