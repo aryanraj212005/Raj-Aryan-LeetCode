@@ -167,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3360-stone-removal-game) |
 | [3921-score-validator](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3921-score-validator) |
@@ -187,6 +188,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
+| [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [3707-equal-score-substrings](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3707-equal-score-substrings) |
 | [3794-reverse-string-prefix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -198,6 +200,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0020-valid-parentheses](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
+| [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
 | ------- |
