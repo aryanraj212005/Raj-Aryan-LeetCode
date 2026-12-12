@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2319-check-if-matrix-is-x-matrix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3921-score-validator](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3921-score-validator) |
 ## Hash Table
 |  |
@@ -63,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3360-stone-removal-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Recursion
@@ -105,6 +107,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
 | ------- |
@@ -128,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0942-di-string-match) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Brainteaser
 |  |
 | ------- |
