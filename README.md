@@ -230,6 +230,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0572-subtree-of-another-tree](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0572-subtree-of-another-tree](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0572-subtree-of-another-tree) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+| [2236-root-equals-sum-of-children](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2236-root-equals-sum-of-children) |
 ## Hash Function
 |  |
 | ------- |
