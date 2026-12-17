@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2256-minimum-average-difference) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 | [3452-sum-of-good-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3452-sum-of-good-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1518-water-bottles](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1518-water-bottles) |
 | [2235-add-two-integers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -111,6 +113,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -325,4 +328,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0530-minimum-absolute-difference-in-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0530-minimum-absolute-difference-in-bst) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
