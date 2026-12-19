@@ -38,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2319-check-if-matrix-is-x-matrix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3452-sum-of-good-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3452-sum-of-good-numbers) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
@@ -49,6 +50,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0268-missing-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 ## Math
 |  |
 | ------- |
@@ -289,6 +291,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Combinatorics
 |  |
