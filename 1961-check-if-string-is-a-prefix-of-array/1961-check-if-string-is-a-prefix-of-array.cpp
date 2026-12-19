@@ -4,9 +4,10 @@ public:
         string ans = "";
         for(int i=0;i<word.size();i++) {
             ans += word[i];
-            if(s == ans && ans.length() >= s.length()) {
+            if(s == ans) {
                 return true;
             }
+            if(ans.length() > s.length()) return false;
         }
         return false;
     }
