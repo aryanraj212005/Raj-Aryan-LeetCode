@@ -51,6 +51,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
 |  |
 | ------- |
@@ -118,6 +119,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Two Pointers
 |  |
@@ -144,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0942-di-string-match) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 ## Brainteaser
 |  |
@@ -213,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3707-equal-score-substrings](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3707-equal-score-substrings) |
 | [3794-reverse-string-prefix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3884-first-matching-character-from-both-ends) |
@@ -293,6 +297,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
 ## Combinatorics
 |  |
