@@ -66,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1290-convert-binary-number-in-a-linked-list-to-integer](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1290-convert-binary-number-in-a-linked-list-to-integer) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1518-water-bottles](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1518-water-bottles) |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2235-add-two-integers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
