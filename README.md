@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0319-bulb-switcher) |
 | [0628-maximum-product-of-three-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0628-maximum-product-of-three-numbers) |
 | [0836-rectangle-overlap](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0836-rectangle-overlap) |
 | [1025-divisor-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1025-divisor-game) |
@@ -152,6 +153,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Brainteaser
 |  |
 | ------- |
+| [0319-bulb-switcher](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0319-bulb-switcher) |
 | [1025-divisor-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1025-divisor-game) |
 ## Game Theory
 |  |
