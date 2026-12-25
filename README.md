@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0942-di-string-match](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0942-di-string-match) |
 | [0994-rotting-oranges](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0994-rotting-oranges) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1441-build-an-array-with-stack-operations](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1539-kth-missing-positive-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1539-kth-missing-positive-number) |
 | [1637-widest-vertical-area-between-two-points-containing-no-points](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1637-widest-vertical-area-between-two-points-containing-no-points) |
 | [1886-determine-whether-matrix-can-be-obtained-by-rotation](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1886-determine-whether-matrix-can-be-obtained-by-rotation) |
@@ -192,6 +193,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0867-transpose-matrix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0867-transpose-matrix) |
+| [1441-build-an-array-with-stack-operations](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [1518-water-bottles](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1518-water-bottles) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
@@ -235,6 +237,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0020-valid-parentheses) |
 | [0094-binary-tree-inorder-traversal](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0094-binary-tree-inorder-traversal) |
 | [0678-valid-parenthesis-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0678-valid-parenthesis-string) |
+| [1441-build-an-array-with-stack-operations](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1441-build-an-array-with-stack-operations) |
 | [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 ## Bracket Sequences
 |  |
