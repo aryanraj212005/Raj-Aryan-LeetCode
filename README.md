@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1913-maximum-product-difference-between-two-pairs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1913-maximum-product-difference-between-two-pairs) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2149-rearrange-array-elements-by-sign](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2149-rearrange-array-elements-by-sign) |
 | [2239-find-closest-number-to-zero](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2239-find-closest-number-to-zero) |
@@ -52,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0268-missing-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Math
@@ -220,6 +222,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2114-maximum-number-of-words-found-in-sentences](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2114-maximum-number-of-words-found-in-sentences) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
@@ -307,6 +310,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
