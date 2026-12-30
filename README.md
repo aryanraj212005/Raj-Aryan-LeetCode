@@ -39,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2256-minimum-average-difference](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2256-minimum-average-difference) |
 | [2319-check-if-matrix-is-x-matrix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2319-check-if-matrix-is-x-matrix) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2567-minimum-score-by-changing-two-elements) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3452-sum-of-good-numbers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3452-sum-of-good-numbers) |
@@ -228,6 +229,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3110-score-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3110-score-of-a-string) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3707-equal-score-substrings](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3707-equal-score-substrings) |
@@ -311,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
+| [2586-count-the-number-of-vowel-strings-in-range](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3968-maximum-manhattan-distance-after-all-moves](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3968-maximum-manhattan-distance-after-all-moves) |
