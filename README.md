@@ -233,6 +233,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2390-removing-stars-from-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2390-removing-stars-from-a-string) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3110-score-of-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3110-score-of-a-string) |
+| [3136-valid-word](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3136-valid-word) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3707-equal-score-substrings](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3707-equal-score-substrings) |
 | [3794-reverse-string-prefix](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3794-reverse-string-prefix) |
