@@ -75,6 +75,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2177-find-three-consecutive-integers-that-sum-to-a-given-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2177-find-three-consecutive-integers-that-sum-to-a-given-number) |
 | [2235-add-two-integers](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2235-add-two-integers) |
 | [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2427-number-of-common-factors) |
 | [3024-type-of-triangle](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3024-type-of-triangle) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3222-find-the-winning-player-in-coin-game) |
 | [3360-stone-removal-game](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3360-stone-removal-game) |
@@ -211,6 +212,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0845-longest-mountain-in-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0845-longest-mountain-in-array) |
+| [2427-number-of-common-factors](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2427-number-of-common-factors) |
 ## String
 |  |
 | ------- |
@@ -326,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
 | [2413-smallest-even-multiple](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2413-smallest-even-multiple) |
+| [2427-number-of-common-factors](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2427-number-of-common-factors) |
 | [3618-split-array-by-prime-indices](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3618-split-array-by-prime-indices) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Least Common Multiple
@@ -336,10 +339,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
+| [2427-number-of-common-factors](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Greatest Common Divisor
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1201-ugly-number-iii) |
+| [2427-number-of-common-factors](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2427-number-of-common-factors) |
 ## Inclusion-Exclusion Principle
 |  |
 | ------- |
