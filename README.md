@@ -55,6 +55,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0268-missing-number](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0268-missing-number) |
 | [0653-two-sum-iv-input-is-a-bst](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0653-two-sum-iv-input-is-a-bst) |
 | [1394-find-lucky-integer-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1394-find-lucky-integer-in-an-array) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3185-count-pairs-that-form-a-complete-day-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3185-count-pairs-that-form-a-complete-day-ii) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
@@ -224,6 +225,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0680-valid-palindrome-ii) |
 | [0942-di-string-match](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/0942-di-string-match) |
 | [1784-check-if-binary-string-has-at-most-one-segment-of-ones](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1784-check-if-binary-string-has-at-most-one-segment-of-ones) |
+| [1796-second-largest-digit-in-a-string](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1796-second-largest-digit-in-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2053-kth-distinct-string-in-an-array](https://github.com/aryanraj212005/Raj-Aryan-LeetCode/tree/master/2053-kth-distinct-string-in-an-array) |
